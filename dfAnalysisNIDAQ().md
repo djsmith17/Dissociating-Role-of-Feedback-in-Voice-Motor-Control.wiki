@@ -1,0 +1,1 @@
+This function organizes and analyzes the raw NIDAQ recordings taken from sensors and audio devices during experiments measuring changes in f0. Specifically this function is responsible for cataloging the timing dynamics of the perturbation trigger signals, as well as measuring the sensor dynamics of the sensors that verify appropriate stimulus levels.
