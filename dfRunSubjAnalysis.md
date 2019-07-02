@@ -1,0 +1,1 @@
+dfRunSubjAnalysis() is my main script for analyzing recorded audio files and sensor information from experiments studying voice motor control. This function is set up to analyze multiple subject and runs in an identical fashion.
