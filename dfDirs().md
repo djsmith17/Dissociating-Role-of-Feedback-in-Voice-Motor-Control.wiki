@@ -1,7 +1,7 @@
 [Link to file](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/blob/master/Presentation/dfDirs.m)  
 Author: Andres
 
-I would recommend becoming familiar with this script first. dfDirs organizes and sets the paths the experiment procedures require. This function has two main goals. The first is to identify the host of the machine you are currently working on (essentially the name of the computer, e.g. CNS-WS5, or Dante-Laptop). If you need help identifying your computer’s hostname, run the following two lines in the MATLAB command window.  
+I would recommend becoming familiar with this script first. dfDirs() organizes and sets the paths that the experiment procedures require. This function has two main goals. The first is to identify the host of the machine you are currently working on (essentially the name of the computer, e.g. CNS-WS5, or Dante-Laptop). If you need help identifying your computer’s hostname, run the following two lines in the MATLAB command window.  
 
 `[~,host] = system('hostname');`  
 `host     = deblank(host)`   
