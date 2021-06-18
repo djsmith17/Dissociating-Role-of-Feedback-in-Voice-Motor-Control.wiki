@@ -8,8 +8,8 @@
 
 # Data Analysis	
 [dfRunSubjAnalysis()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfRunSubjAnalysis())  
-[dfAnalysisAudapter()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfAnalysisAudapter())
-[dfAnalysisAudio()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfAnalysisAudio())  
+[dfAnalysisAudapter()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfAnalysisAudapter())  
+[dfAnalysisAudio()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfAnalysisAudio())
 [MicHeadAlignProcess](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/MicHeadAlignProcess)
 
 # Other	
