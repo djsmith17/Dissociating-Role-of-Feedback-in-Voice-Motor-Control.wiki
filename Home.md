@@ -4,6 +4,7 @@ Welcome to the Dissociating-Role-of-Feedback-in-Voice-Motor-Control wiki!
 [dfDirs()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfDirs())
 
 # Data Recording
+[dfRunSFPerturb()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfRunSFPerturb())
 
 # Data Analytics
 
