@@ -1,7 +1,10 @@
 # Presentation
 [dfDirs()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfDirs())
 
-# Data Recording	
+# Data Recording
+## Experimental Setup
+
+## Experimental Paradigms	
 [dfRunSFPerturb()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfRunSFPerturb())
 
 # Data Quality Control
