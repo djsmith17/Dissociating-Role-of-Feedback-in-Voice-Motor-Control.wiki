@@ -1,4 +1,11 @@
 [Link to file](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/blob/master/Presentation/dfRecBaselineVoice.m)  
 Author: Dante
 
-This script records short samples of an individual's voice as they are instructed to produce a pure-tone. The sequence of the trial progression is similar to the main scripts [dfRunSFPerturb](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfRunSFPerturb()), but without the voice loudness feedback. There are not perturbations present either. Indeed the make up the code is very similar to the main scripts as well, and borrow many of the same helper files. This is a great script for checking your microphone gain levels, and testing its frequency response, which is why I built in a switch case for microphone calibrations
+dfRecBaselineVoice() records short samples of audio for two express purposes: (1) To record samples of a participants voice before experimentation and (2) for calibrating baseline microphone levels before the start of an experiment involving (1). When the script is run, a dialogue appears to select which use case you want to use. Here are further instructions for each use case:
+
+## Baseline Voice
+
+## Calibrate Microphone
+When calibrate microphone is selected, a second dialogue box appears. This will prompt you to enter in the decibel reading of a sound source that your microphone will record. This will give the script and the calibration file of how loud the source is at the distance it is being measured. This script will take three measurements of the source and provide the average loudness and fundamental frequency of the source. It will also save the calibration file in a results folder to be referenced at other parts of the experimental process. 
+
+The sequence of the trial progression is similar to the main scripts [dfRunSFPerturb](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfRunSFPerturb()), but without the voice loudness feedback, and no perturbations.
