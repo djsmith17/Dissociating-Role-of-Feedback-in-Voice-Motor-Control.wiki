@@ -3,6 +3,7 @@
 
 # Data Recording
 #### Experimental Setup
+[dfRecBaselineVoice()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfRecBaselineVoice())
 
 #### Experimental Paradigms	
 [dfRunSFPerturb()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfRunSFPerturb())
