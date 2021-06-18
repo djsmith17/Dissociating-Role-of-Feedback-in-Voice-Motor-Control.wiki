@@ -1,29 +1,14 @@
 # Presentation
-### [Quick start](Quick-start)	 
+### 
+[dfDirs()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfDirs())
 
- [Examples](Examples)
-
- [Features](Features)	
 
 # Data Recording	
- [Interfaces](Interfaces)
-
- [XML specification](XML-specification)	
-
- [Test_create tool](Test_create-tool)	
+[dfRunSFPerturb()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfRunSFPerturb())
 
 # Data Analysis	
- [Local test](Local-test)	
-
- [Remote test](Remote-test)	
-
- [Pooling tests](Pooling-tests)	
-
- [Sample rate](Sample-rate)	
+[MicHeadAlignProcess](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/MicHeadAlignProcess)
 
 # Other	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
-
- [Troubleshooting](Troubleshooting)
 
   
