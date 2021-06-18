@@ -1,0 +1,4 @@
+[Link to file](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/blob/master/Presentation/dfRecBaselineVoice.m)
+Author: Dante
+
+This script records short samples of an individual's voice as they are instructed to produce a pure-tone. The sequence of the trial progression is similar to the main scripts [dfRunSFPerturb](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfRunSFPerturb()), but without the voice loudness feedback. There are not perturbations present either. Indeed the make up the code is very similar to the main scripts as well, and borrow many of the same helper files. This is a great script for checking your microphone gain levels, and testing its frequency response, which is why I built in a switch case for microphone calibrations
