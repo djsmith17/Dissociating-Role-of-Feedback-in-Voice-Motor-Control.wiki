@@ -1,11 +1,11 @@
 # Presentation
 [dfDirs()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfDirs())
 
-# Data Quality Control
-[dfInspectRawData](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfInspectRawData)
-
 # Data Recording	
 [dfRunSFPerturb()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfRunSFPerturb())
+
+# Data Quality Control
+[dfInspectRawData](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfInspectRawData)
 
 # Data Analysis	
 [dfRunSubjAnalysis()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfRunSubjAnalysis())  
