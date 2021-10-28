@@ -1,7 +1,7 @@
 [Link to File](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/blob/master/Presentation/dfSetVisFB.m)  
 Author: Dante
 
-[msrStr, annoStr] = dfSetVisFb(defMon, curSess, targRMS, bounds) creates a figure, which becomes the visualization involved for trial progression in the behavioral experiments.  
+[msrStr, annoStr] = dfSetVisFb(defMon, curSess, targRMS, bounds) creates a figure, which becomes the visualization involved for trial progression for behavioral experiments.  
 
 INPUTS  
 **defMon:**  Monitor selection. A value of 1 uses the defualt monitor, A value of 2 selects the secondary monitor. There is currently not support for a number of monitors greater than 2.  
