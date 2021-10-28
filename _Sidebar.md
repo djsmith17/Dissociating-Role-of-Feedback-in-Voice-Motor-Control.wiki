@@ -1,5 +1,6 @@
 # Presentation
-[dfDirs()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfDirs())
+[dfDirs()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfDirs())  
+[dfSetVisFB()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfSetVisFB())
 
 # Data Recording
 #### Experimental Setup
@@ -19,5 +20,5 @@
 [MicHeadAlignProcess](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/MicHeadAlignProcess)
 
 # Other	
-
+[VisFeedback_testbed](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/VisFeedback_testbed)
   
