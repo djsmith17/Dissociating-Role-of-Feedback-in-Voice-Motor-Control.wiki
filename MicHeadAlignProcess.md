@@ -5,7 +5,7 @@ MicHeadAlignProcess(analysisVar, trialVar) is a class which handles the time-ali
 
 This calculates delays between the Audapter and NIDAQ microphone recordings, as well as the delay between the Microphone and Headphones in the Audapter recordings. This function is currently called from the following function:  
 [dfAnalysisAudapter](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfAnalysisAudapter()): Run during data analysis without any interim visualization/QC  
-[dfInspectRawData](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfInspectRawData): Real-time visualization of the dynamics of this class.
+[dfInspectRawData](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfInspectRawData): Real-time visualization of the audio dynamics  
 
 analysisVar is a structure of variables from the overall experiment and expects the following (3) fields.  
 **expType:** The Experiment Name (e.g. 'Auditory Perturbation_Perceptual')  
