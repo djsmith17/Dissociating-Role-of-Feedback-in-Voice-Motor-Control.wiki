@@ -1,5 +1,9 @@
+# Theory
+[Speech-Shaped Noise (SSN)](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/Speech-Shaped-Noise-(SSN))  
+
 # Presentation
 [dfDirs()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfDirs())  
+[dfSetAudFB()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfSetAudFB())  
 [dfSetVisFB()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfSetVisFB())  
 [dfUpdateVisFB()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfUpdateVisFB())  
 
@@ -21,5 +25,4 @@
 [MicHeadAlignProcess](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/MicHeadAlignProcess)
 
 # Other	
-[VisFeedback_testbed](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/VisFeedback_testbed)
-  
+[VisFeedback_testbed](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/VisFeedback_testbed)  
