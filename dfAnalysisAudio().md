@@ -11,10 +11,10 @@ Author: Dante Smith
 6. Performing (if applicable) audio dynamics of the mean f0-trace  
 
 INPUTS  
-`dirs` : Structure of the file directories set for the computer in use.  
-`An` : Structure of analysis variables to be shared between analysis steps
-`AudFlag` : Boolean flag for running frequency analysis. Can turn this off if you dont want to reanalyze and just want to resort/organize.  
-`adFlag` : Boolean flag for performing audio dyanamics analytics.  
+`dirs` : Structure of the file directories set for the computer in use  
+`An` : Structure of analysis variables to be shared between analysis steps  
+`AudFlag` : Boolean flag for running frequency analysis. Can turn this off if you dont want to reanalyze and just want to resort/organize  
+`adFlag` : Boolean flag for performing audio dyanamics analytics  
 `f0Flag` : Boolean flag for performing f0-trace calculation, or load previous version?  
 
 OUTPUTS  
