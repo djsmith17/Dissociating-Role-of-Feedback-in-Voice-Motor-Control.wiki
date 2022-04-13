@@ -1,7 +1,7 @@
 [Wiki Home](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki)
 
 # Theory
-[Microphone Calibration](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/MicrophoneCalibration)  
+[Microphone Calibration](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/Microphone-Calibration)  
 [Speech-Shaped Noise (SSN)](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/Speech-Shaped-Noise-(SSN))  
 
 # Presentation
