@@ -50,4 +50,4 @@ Identify the types of headphones to be used in the experiment and attach a coupl
 * Sampled audio tone (~5s) recorded by the microphone
 
 
-![](/Dissociating-Role-of-Feedback-in-Voice-Motor-Control.wiki/media/CalibrateHeadphones.jpg)
+![](https://raw.githubusercontent.com/wiki/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/media/CalibrateHeadphones.jpg)
