@@ -3,7 +3,7 @@
 # Theory
 [Microphone Calibration](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/Microphone-Calibration)  
 [Speech-Shaped Noise (SSN)](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/Speech-Shaped-Noise-(SSN))  
-[Hardware Delay Calibration](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/Hardware-Delay-Calibration)
+[Hardware Delay-Correction](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/Hardware-Delay-Correction)
 
 # Presentation
 [dfDirs()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfDirs())  
