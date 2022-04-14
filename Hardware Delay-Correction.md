@@ -14,10 +14,16 @@ To shorten a long explanation, [dfAnalysisNIDAQ()](https://github.com/djsmith17/
 Once [dfAnalysisAudapter()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/dfAnalysisNIDAQ()) has begun setting up data structures, and it comes time to correct for the delays, the script which handles the delay-correction is called [MicHeadAlignProcess()](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/wiki/MicHeadAlignProcess) and is run for each trial, as seen [here](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/blob/d084d17bd8fad1e084c95cfac83d26f3413eb96d/Analysis/dfAnalysisAudapter.m#L98). 
 
 ## Delay between NIDAQ and MOTU
+Short answer: Cross-correlation between NIDAQ microphone signal and Audapter Microphone signal as seen [here](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/blob/d084d17bd8fad1e084c95cfac83d26f3413eb96d/Analysis/MicHeadAlignProcess.m#L167). Once the delay is found, instead of actually shifting the position of a given signal in time to align the two signals, this method instead shifts the time value of the trigger indices (onset and offset of perturbation) to align with the NIDAQ signal. This way when the Mic/Head signals are sectioned about a given trigger index, the signal that is captured aligns correctly with the actual event (Either Somatosensory or Auditory Perturbation).
 
 ## Delay between Microphones and Headphones
+Short answer: Cross-correlation between the microphone and headphones during the 500ms pre-perturbation period as seen [here](https://github.com/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/blob/d084d17bd8fad1e084c95cfac83d26f3413eb96d/Analysis/MicHeadAlignProcess.m#L206). Once the delay is found, the headphone signal is shifted forward in time so it time-aligns with the microphone. It has been shown that the way Audapter handles its processing delay can be erratic and change during the processing steps. However, until Audapter is engaged to alter feedback, the delay between the microphone and headphones is pretty consistent. 
 
 ## Audio Alignment Result
+Below is an image of the result of the audio time-alignment. It provides a view of how the audio signals look before further analysis is performed. In this case, this audio is from a recorded laryngeal perturbation trial (no auditory feedback perturbation). The legends of MiHe Delay refers to the Microphone/Headphone Delay, and AuNi refers to the Audapter/NIDAQ delay.
+
+Some interesting things of note: I have overlayed the other NIDAQ signals on top of the NIDAQ signal including the pressure sensor (orange) and the preturbation onset and offset (black). The green solid and dashed lines represent the actual beginning and end of the inflation period, and the red solid and dashed line represent the actual beginning and end of the delfation period (Collar). The purple line on the Audapter signals is the detected voice onset (VO)
+
+The audio captured by the NIDAQ is much shorter in length than the audio captured by Audapter. This is because Audapter is running for the entire trial recording, whereas the NIDAQ is only recording during the vocalization period. 
 
 <img src="https://raw.githubusercontent.com/wiki/djsmith17/Dissociating-Role-of-Feedback-in-Voice-Motor-Control/media/TimingAlignmentExample.jpg" />   
-
