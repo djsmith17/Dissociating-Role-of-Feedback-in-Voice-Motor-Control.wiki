@@ -1,1 +1,1 @@
-Correcting for differences between Microphone and Headphone delays
+Using a variety of hardware devices, can lead to a variety of different delays between accompying signals. In the experiments described here, we had 
